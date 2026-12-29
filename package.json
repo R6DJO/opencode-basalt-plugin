@@ -1,0 +1,32 @@
+{
+  "name": "opencode-basalt-plugin",
+  "version": "0.1.0",
+  "description": "OpenCode plugin: keep the basalt provider's model limits in sync with the running basalt server; prompts for URL and API key on first connect.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.ts",
+    "./rpc": "./src/rpc.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.7.0"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "basalt",
+    "llm",
+    "local",
+    "inference"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
